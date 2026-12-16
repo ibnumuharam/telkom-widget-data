@@ -1,0 +1,188 @@
+{
+  "company": "TelkomGroup",
+  "period": "9M 2026",
+  "comparisonPeriod": "9M 2025",
+  "asOf": "2 Nov 2026",
+  "source": "Telkom 9M 2026 results",
+  "remoteURL": "https://raw.githubusercontent.com/ibnumuharam/telkom-widget-data/main/performance.json",
+  "headline": [
+    {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 113.5,
+      "prior": 109.6,
+      "change": 3.5,
+      "basis": "YoY",
+      "prefix": "Rp",
+      "suffix": "T",
+      "decimals": 1
+    },
+    {
+      "key": "ebitda",
+      "label": "EBITDA",
+      "value": 55.5,
+      "prior": 54.4,
+      "change": 2.0,
+      "basis": "YoY",
+      "margin": 48.9,
+      "prefix": "Rp",
+      "suffix": "T",
+      "decimals": 1
+    },
+    {
+      "key": "netIncome",
+      "label": "Net income",
+      "value": 14.4,
+      "prior": 15.8,
+      "basis": "YoY",
+      "margin": 12.7,
+      "prefix": "Rp",
+      "suffix": "T",
+      "decimals": 1
+    }
+  ],
+  "highlights": [
+    {
+      "key": "diit",
+      "label": "Data, Internet & IT",
+      "value": 71.5,
+      "change": 8.3,
+      "basis": "YoY",
+      "prefix": "Rp",
+      "suffix": "T",
+      "decimals": 1
+    },
+    {
+      "key": "normNI",
+      "label": "Normalized NI",
+      "value": 16.5,
+      "change": 3.9,
+      "basis": "YoY",
+      "prefix": "Rp",
+      "suffix": "T",
+      "decimals": 1
+    },
+    {
+      "key": "tselSubs",
+      "label": "Telkomsel subs",
+      "value": 151.1,
+      "change": -4.1,
+      "basis": "YoY",
+      "suffix": " mn",
+      "decimals": 1
+    },
+    {
+      "key": "tselArpu",
+      "label": "Telkomsel ARPU",
+      "value": 44.9,
+      "change": 3.5,
+      "basis": "YoY",
+      "prefix": "Rp",
+      "suffix": "K",
+      "decimals": 1
+    },
+    {
+      "key": "ihSubs",
+      "label": "IndiHome subs",
+      "value": 9.63,
+      "change": 1.2,
+      "basis": "QoQ",
+      "suffix": " mn",
+      "decimals": 2
+    },
+    {
+      "key": "ihArpu",
+      "label": "IndiHome ARPU",
+      "value": 217.7,
+      "change": 3.2,
+      "basis": "QoQ",
+      "prefix": "Rp",
+      "suffix": "K",
+      "decimals": 1
+    },
+    {
+      "key": "mitratel",
+      "label": "Mitratel revenue",
+      "value": 7.01,
+      "change": 1.8,
+      "basis": "YoY",
+      "prefix": "Rp",
+      "suffix": "T",
+      "decimals": 2
+    },
+    {
+      "key": "neutradc",
+      "label": "NeutraDC revenue",
+      "value": 1.39,
+      "change": 17.0,
+      "basis": "YoY",
+      "prefix": "Rp",
+      "suffix": "T",
+      "decimals": 2
+    }
+  ],
+  "outlook": {
+    "title": "FY2026 outlook",
+    "source": "Company guidance, FY25 results; capex range reaffirmed Aug 2026",
+    "items": [
+      {
+        "label": "Revenue growth",
+        "guidance": "+1–3%",
+        "low": 1,
+        "high": 3,
+        "actual": 3.5,
+        "actualLabel": "9M +3.5%"
+      },
+      {
+        "label": "EBITDA margin",
+        "guidance": ">50%",
+        "low": 50,
+        "actual": 48.9,
+        "actualLabel": "9M 48.9%"
+      },
+      {
+        "label": "Capex/revenue",
+        "guidance": "17–19%",
+        "low": 17,
+        "high": 19
+      }
+    ]
+  },
+  "resultsWatch": {
+    "nextPeriod": "FY 2026",
+    "expected": "Mar–May 2027",
+    "watchAfter": "2027-01-15",
+    "query": "Telkom Indonesia TLKM laba pendapatan 2026",
+    "keywords": [
+      "laba",
+      "pendapatan",
+      "revenue",
+      "net income",
+      "kinerja",
+      "ebitda"
+    ]
+  },
+  "live": {
+    "refreshMinutes": 15,
+    "quotes": [
+      {
+        "symbol": "TLKM.JK",
+        "name": "Telkom (TLKM)",
+        "role": "Group",
+        "sharesOutstanding": 99062216600
+      },
+      {
+        "symbol": "MTEL.JK",
+        "name": "Mitratel (MTEL)",
+        "role": "OpCo"
+      },
+      {
+        "symbol": "^JKSE",
+        "name": "JCI index",
+        "role": "Benchmark"
+      }
+    ],
+    "newsQuery": "\"Telkom Indonesia\" OR TelkomGroup OR Telkomsel OR Mitratel OR NeutraDC OR IndiHome OR Telin",
+    "newsLanguage": "id"
+  }
+}
