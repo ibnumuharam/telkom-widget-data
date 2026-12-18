@@ -1,0 +1,150 @@
+{
+  "asOf": "16 Dec 2026",
+  "competitive": {
+    "period": "Q3 2026",
+    "source": "Operator Q3 2026 releases",
+    "newsQuery": "Starlink Indonesia OR \"direct to cell\" OR \"satelit langsung ke HP\" OR Indosat OR XLSmart OR \"perang harga\" operator seluler",
+    "operators": [
+      {
+        "name": "Telkomsel",
+        "symbol": "TLKM.JK",
+        "isTelkom": true,
+        "subs": 151.1,
+        "subsChange": -4.1,
+        "arpu": 44.9,
+        "arpuChange": 3.5,
+        "revenueNote": "Q3 rev Rp27.25T, −1% YoY"
+      },
+      {
+        "name": "Indosat",
+        "symbol": "ISAT.JK",
+        "subs": 91.5,
+        "subsChange": -3.3,
+        "arpu": 46.0,
+        "revenueNote": "9M rev Rp45.75T, +11.1% YoY"
+      },
+      {
+        "name": "XLSmart",
+        "symbol": "EXCL.JK",
+        "subs": 70.0,
+        "subsChange": -12.1,
+        "arpu": 47.5,
+        "arpuChange": 22.1,
+        "revenueNote": "9M rev Rp35.77T, +17% YoY"
+      }
+    ]
+  },
+  "macro": {
+    "source": "BI, BPS, Kemenkeu",
+    "biRate": {
+      "value": 6.25,
+      "change": 0.25,
+      "asOf": "16 Dec 2026",
+      "note": "RDG 15–16 Dec: +25 bps"
+    },
+    "inflation": {
+      "value": 3.01,
+      "asOf": "Nov 2026"
+    },
+    "sun10y": {
+      "value": 8.03,
+      "asOf": "12 Dec 2026"
+    },
+    "nextEvent": "Next BI meeting: Jan 2027"
+  },
+  "regulatory": {
+    "newsQuery": "Komdigi telekomunikasi OR spektrum frekuensi OR \"BHP frekuensi\" OR Danantara Telkom OR KPPU telekomunikasi OR \"pusat data\" regulasi",
+    "watchlist": [
+      {
+        "title": "Satellite direct-to-phone (NTN-D2D)",
+        "status": "Komdigi study"
+      },
+      {
+        "title": "Data center classes (A/B/C by MW)",
+        "status": "Planned rule"
+      },
+      {
+        "title": "InfraNexia fiber wholesale spin-off",
+        "status": "Done 30 Sep 2026"
+      }
+    ]
+  },
+  "growth": {
+    "period": "9M 2026",
+    "source": "Telkom & Mitratel 9M 2026 results",
+    "newsQuery": "NeutraDC OR \"data center\" Telkom OR InfraNexia OR \"kabel laut\" Telkom OR Mitratel fiber OR Telkom AI",
+    "items": [
+      {
+        "label": "NeutraDC revenue",
+        "value": "Rp1.39T",
+        "change": 17.0,
+        "note": "EBITDA +35%"
+      },
+      {
+        "label": "Data, Internet & IT",
+        "value": "Rp71.5T",
+        "change": 8.3
+      },
+      {
+        "label": "Billable fiber (MTEL)",
+        "value": "76,761 km",
+        "change": 13.3
+      },
+      {
+        "label": "Mitratel towers",
+        "value": "40,704",
+        "note": "Tenancy 1.60x"
+      },
+      {
+        "label": "JKT-1 Cikarang DC",
+        "value": "21.5 MW",
+        "note": "Fully used Q4 2026"
+      },
+      {
+        "label": "Subsea cables",
+        "value": "ICE 1 landed",
+        "note": "INSICA due Q4 2026"
+      }
+    ],
+    "target": {
+      "label": "NeutraDC capacity plan",
+      "current": 21.5,
+      "target": 400,
+      "unit": "MW",
+      "note": "JKT-1 live vs 400 MW target (aspiration 1 GW)"
+    }
+  },
+  "customer": {
+    "complaintQuery": "Telkomsel gangguan OR IndiHome gangguan OR \"keluhan Telkomsel\" OR \"keluhan IndiHome\" OR \"sinyal Telkomsel\"",
+    "apps": [
+      {
+        "id": 651412430,
+        "name": "MyTelkomsel",
+        "owner": "Telkomsel",
+        "isTelkom": true
+      },
+      {
+        "id": 888610275,
+        "name": "myIM3",
+        "owner": "Indosat"
+      },
+      {
+        "id": 683141076,
+        "name": "myXL",
+        "owner": "XLSmart"
+      }
+    ]
+  },
+  "market": {
+    "source": "Analyst consensus; Telkom dividend & results",
+    "consensusTarget": 3479,
+    "analysts": 42,
+    "buyCount": 36,
+    "consensusSource": "Consensus of 42 analysts",
+    "dps": 221,
+    "dpsNote": "FY2025 dividend, paid Jul 2026",
+    "netIncomeTTM": 16.41,
+    "ebitdaTTM": 73.3,
+    "sharesOutstanding": 99062216600
+  }
+}
