@@ -3,7 +3,7 @@
   "competitive": {
     "period": "Q3 2026",
     "source": "Operator Q3 2026 releases",
-    "newsQuery": "Starlink Indonesia OR \"direct to cell\" OR \"satelit langsung ke HP\" OR Indosat OR XLSmart OR \"perang harga\" operator seluler",
+    "newsQuery": "Starlink Indonesia OR \"direct to cell\" OR \"satelit langsung ke HP\" || Indosat OR XLSmart OR \"XL Axiata\" OR Smartfren || \"perang harga\" OR \"tarif internet\" OR \"operator seluler\" OR \"harga paket data\"",
     "operators": [
       {
         "name": "Telkomsel",
@@ -53,7 +53,7 @@
     "nextEvent": "Next BI meeting: Jan 2027"
   },
   "regulatory": {
-    "newsQuery": "Komdigi telekomunikasi OR spektrum frekuensi OR \"BHP frekuensi\" OR Danantara Telkom OR KPPU telekomunikasi OR \"pusat data\" regulasi",
+    "newsQuery": "Komdigi telekomunikasi OR \"BHP frekuensi\" OR \"lelang frekuensi\" OR spektrum || Danantara Telkom OR \"BUMN telekomunikasi\" || KPPU telekomunikasi OR \"pusat data\" regulasi OR \"data pribadi\"",
     "watchlist": [
       {
         "title": "Satellite direct-to-phone (NTN-D2D)",
@@ -72,7 +72,7 @@
   "growth": {
     "period": "9M 2026",
     "source": "Telkom & Mitratel 9M 2026 results",
-    "newsQuery": "NeutraDC OR \"data center\" Telkom OR InfraNexia OR \"kabel laut\" Telkom OR Mitratel fiber OR Telkom AI",
+    "newsQuery": "NeutraDC OR \"data center\" Telkom OR \"pusat data\" Telkom || InfraNexia OR Mitratel fiber OR \"kabel laut\" Telkom || Telkom AI OR \"Telkomsel AI\" OR \"Telkom digital\"",
     "items": [
       {
         "label": "NeutraDC revenue",
