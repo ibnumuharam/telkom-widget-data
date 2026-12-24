@@ -1,5 +1,5 @@
 {
-  "asOf": "21 Dec 2026",
+  "asOf": "24 Dec 2026",
   "competitive": {
     "period": "Q3 2026",
     "source": "Operator Q3 2026 releases",
@@ -50,7 +50,7 @@
       "value": 8.13,
       "asOf": "18 Dec 2026"
     },
-    "nextEvent": "Next BI meeting: Jan 2027"
+    "nextEvent": "Next BI meeting: 19–20 Jan 2027"
   },
   "regulatory": {
     "newsQuery": "Komdigi telekomunikasi OR \"BHP frekuensi\" OR \"lelang frekuensi\" OR spektrum || Danantara Telkom OR \"BUMN telekomunikasi\" || KPPU telekomunikasi OR \"pusat data\" regulasi OR \"data pribadi\"",
@@ -137,10 +137,10 @@
   },
   "market": {
     "source": "Analyst consensus; Telkom dividend & results",
-    "consensusTarget": 3479,
-    "analysts": 42,
-    "buyCount": 36,
-    "consensusSource": "Consensus of 42 analysts",
+    "consensusTarget": 2931,
+    "analysts": 24,
+    "buyCount": 20,
+    "consensusSource": "Investing.com, 24 analysts (3-mo poll)",
     "dps": 221,
     "dpsNote": "FY2025 dividend, paid Jul 2026",
     "netIncomeTTM": 16.41,
